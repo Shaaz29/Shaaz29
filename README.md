@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Shaaz29&label=Profile%20views&color=0F766E&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Shaaz29&label=Profile%20Views&color=0E75B6&style=flat" alt="Profile views" />
 </p>
 
 ## About me
@@ -21,35 +21,78 @@ I graduated from **Aligarh Muslim University** with an MCA in 2026. I build web 
 
 I'm **open to full-stack developer roles, internships and collaborations**. [Let's connect on LinkedIn](https://www.linkedin.com/in/ahmadshaaz/).
 
+---
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shaaz29&theme=github-dark&hide_border=true" width="100%" alt="Contribution graph" />
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=Shaaz29&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub statistics" />
+  <img height="170" src="https://streak-stats.demolab.com?user=Shaaz29&theme=github-dark-blue&hide_border=true" alt="Total contributions, current streak and longest streak" />
+</p>
+
+<p align="center">
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Shaaz29&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Most used languages" />
+</p>
+
+---
+
 ## Tech stack
 
 **Programming languages & SQL**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-334155?style=flat-square) ![Java](https://img.shields.io/badge/Java-334155?style=flat-square) ![Python](https://img.shields.io/badge/Python-334155?style=flat-square) ![C](https://img.shields.io/badge/C-334155?style=flat-square) ![C++](https://img.shields.io/badge/C%2B%2B-334155?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-334155?style=flat-square)
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" height="33" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Java-E76F00?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" height="33" alt="Java" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" height="33" alt="Python" />
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&amp;logo=c&amp;logoColor=white" height="33" alt="C" />
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white" height="33" alt="C++" />
+<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" height="33" alt="SQL" />
 
 **Frontend**
 
-![React](https://img.shields.io/badge/React-0F766E?style=flat-square) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0F766E?style=flat-square) ![HTML5](https://img.shields.io/badge/HTML5-0F766E?style=flat-square) ![CSS3](https://img.shields.io/badge/CSS3-0F766E?style=flat-square) ![Bootstrap](https://img.shields.io/badge/Bootstrap-0F766E?style=flat-square)
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&amp;logo=react&amp;logoColor=black" height="33" alt="React" />
+<img src="https://img.shields.io/badge/Tailwind%20CSS-087EA4?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white" height="33" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" height="33" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css&amp;logoColor=white" height="33" alt="CSS3" />
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&amp;logo=bootstrap&amp;logoColor=white" height="33" alt="Bootstrap" />
 
 **Backend**
 
-![Node.js](https://img.shields.io/badge/Node.js-334155?style=flat-square) ![Express.js](https://img.shields.io/badge/Express.js-334155?style=flat-square) ![Django](https://img.shields.io/badge/Django-334155?style=flat-square) ![Django REST Framework](https://img.shields.io/badge/Django%20REST%20Framework-334155?style=flat-square)
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" height="33" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&amp;logo=express&amp;logoColor=white" height="33" alt="Express.js" />
+<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&amp;logo=django&amp;logoColor=white" height="33" alt="Django" />
+<img src="https://img.shields.io/badge/Django%20REST%20Framework-FF1709?style=for-the-badge&amp;logo=django&amp;logoColor=white" height="33" alt="Django REST Framework" />
 
 **Databases**
 
-![MongoDB](https://img.shields.io/badge/MongoDB-0F766E?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-0F766E?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-0F766E?style=flat-square)
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white" height="33" alt="MongoDB" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" height="33" alt="MySQL" />
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" height="33" alt="SQLite" />
 
 **Cloud & deployment**
 
-![Render](https://img.shields.io/badge/Render-334155?style=flat-square)
+<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&amp;logo=render&amp;logoColor=black" height="33" alt="Render" />
 
 **Tools & platforms**
 
-![Git](https://img.shields.io/badge/Git-0F766E?style=flat-square) ![GitHub](https://img.shields.io/badge/GitHub-0F766E?style=flat-square) ![VS Code](https://img.shields.io/badge/VS%20Code-0F766E?style=flat-square) ![Bash](https://img.shields.io/badge/Bash-0F766E?style=flat-square) ![Google Antigravity](https://img.shields.io/badge/Google%20Antigravity-0F766E?style=flat-square) ![Cursor AI](https://img.shields.io/badge/Cursor%20AI-0F766E?style=flat-square)
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" height="33" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" height="33" alt="GitHub" />
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPlZpc3VhbCBTdHVkaW8gQ29kZTwvdGl0bGU%2BPHBhdGggZD0iTTIzLjE1IDIuNTg3TDE4LjIxLjIxYTEuNDk0IDEuNDk0IDAgMCAwLTEuNzA1LjI5bC05LjQ2IDguNjMtNC4xMi0zLjEyOGEuOTk5Ljk5OSAwIDAgMC0xLjI3Ni4wNTdMLjMyNyA3LjI2MUExIDEgMCAwIDAgLjMyNiA4Ljc0TDMuODk5IDEyIC4zMjYgMTUuMjZhMSAxIDAgMCAwIC4wMDEgMS40NzlMMS42NSAxNy45NGEuOTk5Ljk5OSAwIDAgMCAxLjI3Ni4wNTdsNC4xMi0zLjEyOCA5LjQ2IDguNjNhMS40OTIgMS40OTIgMCAwIDAgMS43MDQuMjlsNC45NDItMi4zNzdBMS41IDEuNSAwIDAgMCAyNCAyMC4wNlYzLjkzOWExLjUgMS41IDAgMCAwLS44NS0xLjM1MnptLTUuMTQ2IDE0Ljg2MUwxMC44MjYgMTJsNy4xNzgtNS40NDh2MTAuODk2eiIvPjwvc3ZnPg%3D%3D&amp;logoColor=white" height="33" alt="VS Code" />
+<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&amp;logo=gnubash&amp;logoColor=white" height="33" alt="Bash" />
+<img src="https://img.shields.io/badge/Google%20Antigravity-365DDB?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJ3aGl0ZSIgZmlsbC1ydWxlPSJldmVub2RkIiBoZWlnaHQ9IjI0IiBzdHlsZT0iZmxleDpub25lO2xpbmUtaGVpZ2h0OjEiIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjx0aXRsZT5BbnRpZ3Jhdml0eTwvdGl0bGU%2BPHBhdGggZD0iTTIxLjc1MSAyMi42MDdjMS4zNCAxLjAwNSAzLjM1LjMzNSAxLjUwOC0xLjUwOEMxNy43MyAxNS43NCAxOC45MDQgMSAxMi4wMzcgMSA1LjE3IDEgNi4zNDIgMTUuNzQuODE1IDIxLjFjLTIuMDEgMi4wMDkuMTY3IDIuNTExIDEuNTA3IDEuNTA2IDUuMTkyLTMuNTE3IDQuODU3LTkuNzE0IDkuNzE1LTkuNzE0IDQuODU3IDAgNC41MjIgNi4xOTcgOS43MTQgOS43MTV6Ij48L3BhdGg%2BPC9zdmc%2B&amp;logoColor=white" height="33" alt="Google Antigravity" />
+<img src="https://img.shields.io/badge/Cursor%20AI-161616?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJ3aGl0ZSIgZmlsbC1ydWxlPSJldmVub2RkIiBoZWlnaHQ9IjI0IiBzdHlsZT0iZmxleDpub25lO2xpbmUtaGVpZ2h0OjEiIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjx0aXRsZT5DdXJzb3I8L3RpdGxlPjxwYXRoIGQ9Ik0yMi4xMDYgNS42OEwxMi41LjEzNWEuOTk4Ljk5OCAwIDAwLS45OTggMEwxLjg5MyA1LjY4YS44NC44NCAwIDAwLS40MTkuNzI2djExLjE4NmMwIC4zLjE2LjU3Ny40Mi43MjdsOS42MDcgNS41NDdhLjk5OS45OTkgMCAwMC45OTggMGw5LjYwOC01LjU0N2EuODQuODQgMCAwMC40Mi0uNzI3VjYuNDA3YS44NC44NCAwIDAwLS40Mi0uNzI2em0tLjYwMyAxLjE3NkwxMi4yMjggMjIuOTJjLS4wNjMuMTA4LS4yMjguMDY0LS4yMjgtLjA2MVYxMi4zNGEuNTkuNTkgMCAwMC0uMjk1LS41MWwtOS4xMS01LjI2Yy0uMTA3LS4wNjItLjA2My0uMjI4LjA2Mi0uMjI4aDE4LjU1Yy4yNjQgMCAuNDI4LjI4Ni4yOTYuNTE0eiI%2BPC9wYXRoPjwvc3ZnPg%3D%3D&amp;logoColor=white" height="33" alt="Cursor AI" />
 
 ## Completed · Data analytics tools
 
-![Microsoft Excel](https://img.shields.io/badge/Microsoft%20Excel-0F766E?style=flat-square) ![Power BI](https://img.shields.io/badge/Power%20BI-0F766E?style=flat-square)
+<img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPk1pY3Jvc29mdCBFeGNlbDwvdGl0bGU%2BPHBhdGggZD0iTTIzIDEuNXEuNDEgMCAuNy4zLjMuMjkuMy43djE5cTAgLjQxLS4zLjctLjI5LjMtLjcuM0g3cS0uNDEgMC0uNy0uMy0uMy0uMjktLjMtLjdWMThIMXEtLjQxIDAtLjctLjMtLjMtLjI5LS4zLS43VjdxMC0uNDEuMy0uN1EuNTggNiAxIDZoNVYyLjVxMC0uNDEuMy0uNy4yOS0uMy43LS4zek02IDEzLjI4bDEuNDIgMi42NmgyLjE0bC0yLjM4LTMuODcgMi4zNC0zLjhINy40NmwtMS4zIDIuNC0uMDUuMDgtLjA0LjA5LS42NC0xLjI4LS42Ni0xLjI5SDIuNTlsMi4yNyAzLjgyLTIuNDggMy44NWgyLjE2ek0xNC4yNSAyMXYtM0g3LjV2M3ptMC00LjV2LTMuNzVIMTJ2My43NXptMC01LjI1VjcuNUgxMnYzLjc1em0wLTUuMjVWM0g3LjV2M3ptOC4yNSAxNXYtM2gtNi43NXYzem0wLTQuNXYtMy43NWgtNi43NXYzLjc1em0wLTUuMjVWNy41aC02Ljc1djMuNzV6bTAtNS4yNVYzaC02Ljc1djNaIi8%2BPC9zdmc%2B&amp;logoColor=white" height="33" alt="Microsoft Excel" />
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJibGFjayIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPlBvd2VyIEJJPC90aXRsZT48cGF0aCBkPSJNMTAgMTJhMSAxIDAgMCAxIDEgMXYxMUg0YTEgMSAwIDAgMS0xLTFWMTNhMSAxIDAgMCAxIDEtMWg2Wm0tMi0uNVY3YTEgMSAwIDAgMSAxLTFoNmExIDEgMCAwIDEgMSAxdjE3aC00LjVWMTNhMS41IDEuNSAwIDAgMC0xLjUtMS41SDhabTUtNlYxYTEgMSAwIDAgMSAxLTFoNmExIDEgMCAwIDEgMSAxdjIyYTEgMSAwIDAgMS0xIDFoLTMuNVY3QTEuNSAxLjUgMCAwIDAgMTUgNS41aC0yWiIvPjwvc3ZnPg%3D%3D&amp;logoColor=black" height="33" alt="Power BI" />
 
 ## Currently learning
 
@@ -65,24 +108,6 @@ I'm **open to full-stack developer roles, internships and collaborations**. [Let
    Credential ID `6a873600486a680be70c05ab`
 2. [Learn C++ Programming – Beginner to Advanced (Deep Dive in C++)](https://www.udemy.com/certificate/UC-f4153bcd-ef09-4296-a97c-33ba9b5fd774/) — Udemy
 3. [Microsoft Azure Machine Learning for Data Scientists](https://coursera.org/share/0bcd78cb1405ffc564fc927c36776327/) — Coursera
-
-## GitHub activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shaaz29&bg_color=0D1117&color=CBD5E1&line=2DD4BF&point=99F6E4&hide_border=true" width="100%" alt="Ahmad Shaaz's GitHub contribution graph" />
-</p>
-
-<details>
-<summary>GitHub statistics, contribution streak and most used languages</summary>
-
-<p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Shaaz29&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&title_color=2DD4BF&icon_color=2DD4BF" alt="GitHub statistics" />
-  <img height="165" src="https://streak-stats.demolab.com?user=Shaaz29&theme=github-dark-blue&hide_border=true&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF" alt="GitHub contribution streak" />
-</p>
-<p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Shaaz29&layout=compact&theme=github_dark&hide_border=true&langs_count=8&title_color=2DD4BF" alt="Most used languages in public repositories" />
-</p>
-</details>
 
 ---
 
